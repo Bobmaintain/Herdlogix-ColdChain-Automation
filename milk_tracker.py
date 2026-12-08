@@ -32,7 +32,7 @@ print("--- STARTING HERDLOGIX MEAT AND DAIRY COLD-CHAIN DISPATCH ---")
 
 fleet = [
     DairyLogisticsTruck("TK-01", "Farm Route A (High Yield)", 1.5),
-    DairyLogisticsTruck("TK-02", "Farm Route B (Regional Diary)", 2.1),
+    DairyLogisticsTruck("TK-02", "Farm Route B (Regional Dairy)", 2.1),
     DairyLogisticsTruck("TK-03", "Farm Route C (Divisional Meat)", 3.4)
 ]
 
