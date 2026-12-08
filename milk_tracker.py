@@ -3,7 +3,7 @@ import random
 from datetime import datetime
 
 
-class DiaryLogisticsTruck:
+class DairyLogisticsTruck:
     def __init__(self, truck_id, route_name, initial_temp):
         self.truck_id = truck_id
         self.route_name = route_name
@@ -28,12 +28,12 @@ class DiaryLogisticsTruck:
 
 
 # Simulate a real-time fleet management dashboard
-print("--- STARTING HERDLOGIX MEAT AND DIARY COLD-CHAIN DISPATCH ---")
+print("--- STARTING HERDLOGIX MEAT AND DAIRY COLD-CHAIN DISPATCH ---")
 
 fleet = [
-    DiaryLogisticsTruck("TK-01", "Farm Route A (High Yield)", 1.5),
-    DiaryLogisticsTruck("TK-02", "Farm Route B (Regional Diary)", 2.1),
-    DiaryLogisticsTruck("TK-03", "Farm Route C (Divisional Meat)", 3.4)
+    DairyLogisticsTruck("TK-01", "Farm Route A (High Yield)", 1.5),
+    DairyLogisticsTruck("TK-02", "Farm Route B (Regional Diary)", 2.1),
+    DairyLogisticsTruck("TK-03", "Farm Route C (Divisional Meat)", 3.4)
 ]
 
 # Run a live simulation loop for 5 operational ticks
