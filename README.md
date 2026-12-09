@@ -97,7 +97,6 @@ Herdlogix-ColdChain-Automation/
 │   ├── prediction/
 │   └── sensors/
 ├── tests/
-├── .gitignore
 ├── requirements.txt
 └── README.md
 ```
