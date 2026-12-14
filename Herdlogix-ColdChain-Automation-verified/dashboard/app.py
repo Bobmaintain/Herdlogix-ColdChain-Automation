@@ -12,6 +12,12 @@ if str(PROJECT_ROOT) not in sys.path:
 DATABASE_PATH = PROJECT_ROOT / "data" / "herdlogix.db"
 
 st.set_page_config(page_title="HerdLogix Cold-Chain", page_icon="🌡️", layout="wide")
+
+# Inject Vercel Web Analytics
+st.html("""
+<script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+""")
+
 st.title("🌡️ HerdLogix Cold-Chain Automation")
 st.caption("Simulated refrigerated fleet monitoring — educational prototype")
 
