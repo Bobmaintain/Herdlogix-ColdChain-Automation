@@ -6,6 +6,11 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
+from src.monitoring.excursion import ExcursionAnalyzer
+from src.monitoring.risk_engine import VehicleRiskEngine
+from src.prediction.temperature_forecast import TemperatureForecastEngine
+
+
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
@@ -118,9 +123,6 @@ else:
     )
 
 st.subheader("Excursion episodes and vehicle risk")
-from src.monitoring.excursion import ExcursionAnalyzer
-from src.monitoring.risk_engine import VehicleRiskEngine
-from src.prediction.temperature_forecast import TemperatureForecastEngine
 
 excursion_report = ExcursionAnalyzer().analyse(data)
 if excursion_report.empty:
@@ -155,3 +157,4 @@ st.caption(
     "Forecasts and risk categories are illustrative analytical outputs, "
     "not validated food-safety decisions."
 )
+
